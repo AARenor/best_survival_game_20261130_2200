@@ -1,4 +1,4 @@
-// Boot and the one loop: input, fixed steps, the fen painted, then the paper HUD.
+// Boot and the one loop: read input, step the fen, paint the marsh, then the paper HUD.
 
 import { STEP, VIEW } from './config.js';
 import { createInput } from './input.js';
